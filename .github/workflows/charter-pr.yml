@@ -19,7 +19,7 @@ jobs:
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
         run: printf '%s' "$PR_BODY" > "$RUNNER_TEMP/charter-pr.md"
-      - uses: oleg-koval/charter@v0.2.0
+      - uses: oleg-koval/charter@v0.2.52
         with:
           version: v0.2.0
           report: github
