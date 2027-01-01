@@ -17,4 +17,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: oleg-koval/charter/report@v0.2.0
+      - uses: oleg-koval/charter/report@v0.2.52
